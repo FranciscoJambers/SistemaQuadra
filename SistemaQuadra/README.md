@@ -1,7 +1,7 @@
 # Sistema de Controle de Aluguel de Quadra Esportiva
 
 ## Descrição
-Projeto desenvolvido em Java para simular o controle de aluguel de uma quadra esportiva.
+Projeto desenvolvido em Java com aplicação de regras de negócio.
 
 Esta versão representa a solução **sem padrão MVC**, utilizando classes de domínio, uma classe de controle simples e uma classe `Main` para simulação.
 
